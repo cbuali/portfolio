@@ -221,5 +221,11 @@ body {
     background: ;
 }
 .margin {
-    
+    text-align: center;
+    margin-top: 20vh;
+    background-color: black;
+    height: 50vh;
+}
+.sec-txt1 {
+    color: white;
 }
