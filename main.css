@@ -231,4 +231,14 @@ body {
 }
 .margin2 {
     background-color: black;
+    margin-top: 20vh;
+    height: 50vh;
+}
+.call {
+    color: aliceblue;
+    text-align: right;
+}
+.call1 {
+    text-align: center;
+    color: white;
 }
